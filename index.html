@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ice Road</title>
+<meta name="description" content="A puzzle game on a frozen lake. Pick the road that carries the weight."><meta property="og:title" content="Ice Road"><meta property="og:description" content="A puzzle game on a frozen lake. Pick the road that carries the weight."><meta property="og:image" content="img/icon.png">
+<link rel="icon" href="img/icon.png"><style>
+:root{--night:#0b2a5b;--deep:#0e4a9a;--ice:#d9f1ff;--snow:#f6fbff;--gold:#ffc62a;--ink:#10284d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:18px/1.6 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--snow)}
+a{color:#0a5cc4}img{max-width:100%;display:block}
+.top{position:absolute;inset:0 0 auto;display:flex;justify-content:flex-end;gap:8px;padding:16px 20px;z-index:2}
+.top button{font:inherit;font-size:15px;padding:6px 14px;border-radius:12px;border:2px solid #ffffff80;background:#0b2a5b99;color:#fff;cursor:pointer}
+.top button[aria-pressed=true]{background:#fff;color:var(--night)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero{position:relative;padding:84px 20px 150px;text-align:center;color:#fff;background:linear-gradient(#12336f,#1c67bd 55%,#7cc7f2);overflow:hidden}
+.hero .logo{width:min(560px,86vw);margin:0 auto 12px}
+.hero p{max-width:34ch;margin:0 auto;font-size:clamp(20px,3.4vw,26px);line-height:1.4;font-weight:600;text-wrap:balance}
+.hero .soon{display:table;margin:22px auto 0;padding:6px 18px;font-size:17px;font-weight:700;color:var(--night);background:var(--gold);border-radius:14px}html[data-lang=en] .hero .soon[lang=tr],html[data-lang=tr] .hero .soon[lang=en]{display:none}
+.hero svg{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:0 max(20px,calc(50vw - 560px)) 26px;margin-top:-96px;position:relative;scroll-snap-type:x proximity}
+.shots img{height:min(560px,120vw);width:auto;border-radius:20px;scroll-snap-align:center;box-shadow:0 10px 30px #0b2a5b40}
+main{max-width:720px;margin:0 auto;padding:36px 20px 60px}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.15;margin:0 0 8px}h2{font-size:23px;line-height:1.25;margin:36px 0 6px}
+ul{padding-left:22px}li{margin:6px 0}
+.page{background:linear-gradient(#12336f,#1c67bd);padding:64px 20px 26px}.page img{width:220px;margin:0 auto}
+footer{padding:26px 20px 44px;text-align:center;border-top:2px solid var(--ice);font-size:16px}footer a{margin:0 10px;white-space:nowrap}
+html[data-lang=en] [lang=tr],html[data-lang=tr] [lang=en]{display:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><nav class="top" aria-label="Language"><button value="en">English</button><button value="tr">Türkçe</button></nav>
+<header class="hero"><img class="logo" src="img/logo.png" alt="Ice Road" width="900" height="383">
+<p lang="en">Pick the road that carries the weight. Pick the wrong one, and the ice breaks.</p><p lang="tr">Ağırlığı taşıyan yolu seç. Yanlış yolu seçersen buz kırılır.</p>
+<p class="soon" lang="en">Coming soon to iPhone and iPad</p><p class="soon" lang="tr">Yakında iPhone ve iPad'de</p>
+<svg viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V52C150 10 300 14 470 44s330 34 480 4 190-34 250-22v64z" fill="#f6fbff"/></svg></header>
+<div class="shots" tabindex="0" aria-label="Pictures of the game"><img src="img/01.jpg" alt="Ice Road, picture 1" width="600" height="1067"><img src="img/02.jpg" alt="Ice Road, picture 2" width="600" height="1067"><img src="img/03.jpg" alt="Ice Road, picture 3" width="600" height="1067"><img src="img/04.jpg" alt="Ice Road, picture 4" width="600" height="1067" loading=lazy><img src="img/05.jpg" alt="Ice Road, picture 5" width="600" height="1067" loading=lazy><img src="img/06.jpg" alt="Ice Road, picture 6" width="600" height="1067" loading=lazy><img src="img/07.jpg" alt="Ice Road, picture 7" width="600" height="1067" loading=lazy><img src="img/08.jpg" alt="Ice Road, picture 8" width="600" height="1067" loading=lazy><img src="img/09.jpg" alt="Ice Road, picture 9" width="600" height="1067" loading=lazy><img src="img/10.jpg" alt="Ice Road, picture 10" width="600" height="1067" loading=lazy></div>
+<main><section lang="en"><h1>120 levels, three roads, one finger</h1><p>Every vehicle weighs something and every road of ice can only carry so much. Get the whole convoy across the lake.</p>
+<ul><li>67 vehicles, from a small city car to a truck with a dinosaur skeleton</li><li>A rescue crane that you steer yourself</li><li>Your own town in the snow, built with what your convoys bring</li><li>Undo is always free, there are no energy bars, and the game works offline</li></ul>
+<p>Free to play, with ads and optional purchases. Every level can be solved without paying.</p></section>
+<section lang="tr"><h1>120 bölüm, üç yol, tek parmak</h1><p>Her aracın bir ağırlığı, her buz yolunun taşıyabileceği bir sınır var. Bütün konvoyu gölün karşısına geçir.</p>
+<ul><li>Küçük şehir otomobilinden dinozor iskeleti taşıyan tıra kadar 67 araç</li><li>Kendin kullandığın bir kurtarma vinci</li><li>Konvoylarının getirdikleriyle kurduğun kendi karlı kasaban</li><li>Geri alma her zaman ücretsiz, can sınırı yok, internetsiz de çalışır</li></ul>
+<p>Ücretsizdir; reklam ve isteğe bağlı satın alma içerir. Her bölüm para ödemeden çözülebilir.</p></section></main><footer><p><a href="index.html">Ice Road</a><a href="privacy.html"><span lang="en">Privacy policy</span><span lang="tr">Gizlilik politikası</span></a><a href="support.html"><span lang="en">Support</span><span lang="tr">Destek</span></a></p><p>© 2026 REDEM GAMES</p></footer><script>
+(function(){var r=document.documentElement;function set(l){r.dataset.lang=l;r.lang=l;document.querySelectorAll('.top button').forEach(function(b){b.setAttribute('aria-pressed',b.value===l)})}
+set(location.hash==='#tr'||(!location.hash&&(navigator.language||'').toLowerCase().indexOf('tr')===0)?'tr':'en');
+document.querySelectorAll('.top button').forEach(function(b){b.addEventListener('click',function(){set(b.value);history.replaceState(null,'','#'+b.value)})})})();
+</script></body></html>
